@@ -470,6 +470,7 @@ Para contribuir com o projeto:
 ## 14. Licença
 
 Projeto proprietário do Município de Eusébio.
+Desenvolvido por *Carlos Andreas*
 
 ---
 
